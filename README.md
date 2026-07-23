@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/og-banner.png" width="720" alt="OrganByte" />
+<img src="assets/home.png" width="860" alt="OrganByte — homepage" />
 
 # OrganByte — Corporate Website
 
@@ -58,16 +58,15 @@ optimized images, SEO metadata + structured data, and an integrated AI assistant
 
 <div align="center">
 
-<img src="assets/hero.jpg" width="800" alt="Homepage hero" />
+<img src="assets/services.png" width="860" alt="OrganByte — services page" />
 
-<em>Homepage — animated hero and service showcase</em>
+<em>Services — capability-grouped offerings with an in-page section navigator</em>
 
 <br/><br/>
 
-<img src="assets/case-wadecor.jpg" width="800" alt="Case study — custom web development" />
-<img src="assets/case-jeffsfurniture.jpg" width="800" alt="Case study — Shopify storefront" />
+<img src="assets/case-studies.png" width="860" alt="OrganByte — case studies" />
 
-<em>Case studies — custom web development & Shopify commerce</em>
+<em>Case Studies — a searchable, filterable portfolio of client work</em>
 
 </div>
 
